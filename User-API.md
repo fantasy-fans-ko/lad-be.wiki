@@ -20,7 +20,7 @@
   <tr>
     <td colspan="6">
 
-JSON
+Response
 ----
 
 ```json
@@ -53,7 +53,7 @@ JSON
   <tr>
     <td colspan="6">
 
-JSON
+Response
 ----
 
 ```json
