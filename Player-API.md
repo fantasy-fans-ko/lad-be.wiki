@@ -12,7 +12,7 @@
     <td>선수 단건 조회</td>
     <td>GET</td>
     <td>/api/players?id</td>
-    <td></td>
+    <td>Authorization : Bearer {Token}</td>
     <td></td>
     <td>id (Long)</td>
   </tr>
