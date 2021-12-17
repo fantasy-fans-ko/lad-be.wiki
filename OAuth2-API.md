@@ -25,10 +25,10 @@
   "message": "OK",
   "timestamp": 1639729692,
   "data": {
-  "accessToken" : "토큰의 정보"
-  "kakaoEmail" : "dygks8557@nate.com"
-  "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg"
-  "kakaoName" : "요한"
+  "accessToken" : "Token Inform"
+  "kakaoEmail" : "test@test.com"
+  "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/test/img_110x110.jpg"
+  "kakaoName" : "test"
   }
 }
 ```
