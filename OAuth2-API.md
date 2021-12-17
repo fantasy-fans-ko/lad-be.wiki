@@ -23,26 +23,12 @@
 {
   "code": "OK001",
   "message": "OK",
-  "timestamp": "2021-11-28T18:45:49",
+  "timestamp": 1639729692,
   "data": {
-    "id": 1,
-    "name": "N. Jokic",
-    "position": "F,C",
-    "threePct": 0.386,
-    "ftPct": 0.742,
-    "fgPct": 0.593,
-    "points": 339,
-    "rebounds": 180,
-    "assists": 82,
-    "steals": 17,
-    "blocks": 12,
-    "turnOvers": 44,
-    "tripleDoubles": 2,
-    "teamName": "DEN",
-    "status": "HEALTHY",
-    "imageUrl": "http://localhost:8080/player/N_Jokic.png",
-    "rankPre": 1,
-    "rankCurrent": 1
+  "accessToken" : "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiLsmpTtlZwiLCJhdXRoIjoiUk9MRV9VU0VSIiwiZW1haWwiOiJkeWdrczg1NTdAbmF0ZS5jb20iLCJpYXQiOjE2Mzk3Mjk2OTIsImV4cCI6MTYzOTc0MDQ5Mn0.lO6jw9wV5CDcVMSIkEQmGmfCfvxZmKEM1iAigvDSnlynHepww57DFevtUVZUaaEDGoiNrJDo-9I0n_pQ2lfjIg"
+  "kakaoEmail" : "dygks8557@nate.com"
+  "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg"
+  "kakaoName" : "요한"
   }
 }
 ```
