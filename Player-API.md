@@ -19,11 +19,14 @@
   <tr>
     <td colspan="6">
 
+Response
+---
+
 ```json
 {
   "code": "OK001",
   "message": "OK",
-  "timestamp": "2021-11-28T18:45:49",
+  "timestamp": 1639729692,
   "data": {
     "id": 1,
     "name": "N. Jokic",
@@ -62,11 +65,14 @@
   <tr>
     <td colspan="6">
 
+Response
+---
+
 ```json
 {
   "code": "OK001",
   "message": "OK",
-  "timestamp": "2021-11-28T18:52:06",
+  "timestamp": 1639729692,
   "data": [
     {
       "id": 1,
@@ -175,7 +181,7 @@ Response
 {
   "code": "OK001",
   "message": "OK",
-  "timestamp": "2021-11-28T18:58:19",
+  "timestamp": 1639729692,
   "data": {
     "page": 1,
     "content": [
