@@ -9,7 +9,7 @@
   </tr>
 
   <tr>
-    <td>카카오 로그인</td>
+    <td>카카오 로그인 및 회원가입</td>
     <td></td>
     <td>/oauth2/authorization/kakao</td>
     <td></td>
