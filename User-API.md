@@ -13,7 +13,7 @@
     <td>사용자 단건 조회</td>
     <td>GET</td>
     <td>/api/users?id</td>
-    <td></td>
+    <td>Authorization : Bearer {Token}</td>
     <td></td>
     <td>id (Long)</td>
   </tr>
