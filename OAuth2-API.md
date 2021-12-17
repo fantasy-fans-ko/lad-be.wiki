@@ -25,10 +25,10 @@
   "message": "OK",
   "timestamp": 1639729692,
   "data": {
-      "accessToken" : "Token Inform"
-      "kakaoEmail" : "test@test.com"
-      "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/test/img_110x110.jpg"
-      "kakaoName" : "test"
+    "accessToken" : "Token Inform"
+    "kakaoEmail" : "test@test.com"
+    "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/test/img_110x110.jpg"
+    "kakaoName" : "test"
   }
 }
 ```
