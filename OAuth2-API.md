@@ -25,7 +25,7 @@
   "message": "OK",
   "timestamp": 1639729692,
   "data": {
-  "accessToken" : "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiLsmpTtlZwiLCJhdXRoIjoiUk9MRV9VU0VSIiwiZW1haWwiOiJkeWdrczg1NTdAbmF0ZS5jb20iLCJpYXQiOjE2Mzk3Mjk2OTIsImV4cCI6MTYzOTc0MDQ5Mn0.lO6jw9wV5CDcVMSIkEQmGmfCfvxZmKEM1iAigvDSnlynHepww57DFevtUVZUaaEDGoiNrJDo-9I0n_pQ2lfjIg"
+  "accessToken" : "토큰의 정보"
   "kakaoEmail" : "dygks8557@nate.com"
   "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg"
   "kakaoName" : "요한"
