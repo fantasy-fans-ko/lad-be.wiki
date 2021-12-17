@@ -19,6 +19,9 @@
   <tr>
     <td colspan="6">
 
+Response
+---
+
 ```json
 {
   "code": "OK001",
