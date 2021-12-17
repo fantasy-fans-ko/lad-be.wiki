@@ -9,7 +9,7 @@
   </tr>
 
   <tr>
-    <td>OAuth2 API</td>
+    <td>카카오 로그인</td>
     <td></td>
     <td>/oauth2/authorization/kakao</td>
     <td></td>
