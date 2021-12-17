@@ -21,15 +21,12 @@
 
 ```json
 {
-  "code": "OK001",
-  "message": "OK",
-  "timestamp": 1639729692,
-  "data": {
-    "accessToken" : "Token Inform"
-    "kakaoEmail" : "test@test.com"
-    "kakaoImagePath" : "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/test/img_110x110.jpg"
-    "kakaoName" : "test"
-  }
+    "resultCode": "JWT002",
+    "httpStatus": "400 BAD_REQUEST",
+    "httpMethod": "GET",
+    "message": "유효가 만료된 JWT 입니다.",
+    "path": "/error",
+    "timestamp": 1639730325
 }
 ```
 
