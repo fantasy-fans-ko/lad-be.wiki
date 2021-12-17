@@ -27,7 +27,7 @@ Response
 {
     "code": "OK001",
     "message": "OK",
-    "timestamp": "2021-11-28T18:38:00",
+    "timestamp": 1639729692,
     "data": {
         "id": 1,
         "kakaoCode": "FAKE_CODE1",
@@ -60,7 +60,7 @@ Response
 {
     "code": "OK001",
     "message": "OK",
-    "timestamp": "2021-11-28T18:43:21",
+    "timestamp": 1639729692,
     "data": [
         {
             "id": 1,
