@@ -46,7 +46,7 @@ Response
     <td>사용자 리스트 조회</td>
     <td>GET</td>
     <td>/api/users/all</td>
-    <td></td>
+    <td>Authorization : Bearer {Token}</td>
     <td></td>
     <td></td>
   </tr>
