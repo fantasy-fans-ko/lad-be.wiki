@@ -140,7 +140,7 @@
     <td>선수 페이징 조회</td>
     <td>GET</td>
     <td>/api/players/all</td>
-    <td></td>
+    <td>Authorization : Bearer {Token}</td>
     <td>"pageable" : {
 "page" (default = 1)
 "size": (default = 25)
