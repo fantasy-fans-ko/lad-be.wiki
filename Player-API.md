@@ -55,7 +55,7 @@
     <td>선수 리스트 조회</td>
     <td>GET</td>
     <td>/api/players/all</td>
-    <td></td>
+    <td>Authorization : Bearer {Token}</td>
     <td></td>
     <td></td>
   </tr>
