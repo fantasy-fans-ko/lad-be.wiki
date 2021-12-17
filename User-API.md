@@ -34,7 +34,6 @@ Response
         "kakaoImagePath": "FAKE_IMG1",
         "kakaoEmail": "FAKE_EMAIL1"
     }
-
 }
 ```
 
