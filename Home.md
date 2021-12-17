@@ -9,4 +9,4 @@ Welcome to the lad-be wiki!
 
 ### [OAuth2 API](https://github.com/fantasy-fans-ko/lad-be/wiki/OAuth2-API)
 
-### [Error API](https://github.com/fantasy-fans-ko/lad-be/wiki/Error-API)
+### [Error Response](https://github.com/fantasy-fans-ko/lad-be/wiki/Error-Response)
