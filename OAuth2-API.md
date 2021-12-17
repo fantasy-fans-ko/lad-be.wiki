@@ -9,12 +9,12 @@
   </tr>
 
   <tr>
-    <td>선수 단건 조회</td>
-    <td>GET</td>
-    <td>/api/players?id</td>
+    <td>OAuth2 API</td>
+    <td></td>
+    <td>/oauth2/authorization/kakao</td>
     <td></td>
     <td></td>
-    <td>id (Long)</td>
+    <td></td>
   </tr>
   <tr>
     <td colspan="6">
