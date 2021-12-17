@@ -9,7 +9,7 @@
   </tr>
 
   <tr>
-    <td>Error Response</td>
+    <td>에러 응답</td>
     <td></td>
     <td></td>
     <td>Authorization : Bearer {Token}</td>
