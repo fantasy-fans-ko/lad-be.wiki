@@ -7,6 +7,6 @@ Welcome to the lad-be wiki!
 
 ### [Player API](https://github.com/fantasy-fans-ko/lad-be/wiki/Player-API)
 
-### [Kakao API](https://github.com/fantasy-fans-ko/lad-be/wiki/Kakao-API)
+### [OAuth2 API](https://github.com/fantasy-fans-ko/lad-be/wiki/OAuth2-API)
 
 ### [Error API](https://github.com/fantasy-fans-ko/lad-be/wiki/Error-API)
