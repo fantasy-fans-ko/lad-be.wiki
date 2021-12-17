@@ -12,7 +12,7 @@
     <td>JWT Error</td>
     <td></td>
     <td></td>
-    <td>Authrization : Bearer Token</td>
+    <td>Authorization : Bearer {Token}</td>
     <td></td>
     <td></td>
   </tr>
