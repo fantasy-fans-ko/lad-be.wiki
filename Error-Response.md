@@ -9,10 +9,10 @@
   </tr>
 
   <tr>
-    <td>Error Response</td>
+    <td>JWT Error</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Authrization : Bearer Token</td>
     <td></td>
     <td></td>
   </tr>
