@@ -30,7 +30,6 @@ Response
     "timestamp": 1639729692,
     "data": {
         "id": 1,
-        "kakaoCode": "FAKE_CODE1",
         "kakaoImagePath": "FAKE_IMG1",
         "kakaoEmail": "FAKE_EMAIL1"
     }
@@ -63,19 +62,16 @@ Response
     "data": [
         {
             "id": 1,
-            "kakaoCode": "FAKE_CODE1",
             "kakaoImagePath": "FAKE_IMG1",
             "kakaoEmail": "FAKE_EMAIL1"
         },
         {
             "id": 2,
-            "kakaoCode": "FAKE_CODE2",
             "kakaoImagePath": "FAKE_IMG2",
             "kakaoEmail": "FAKE_EMAIL2"
         },
         {
             "id": 3,
-            "kakaoCode": "FAKE_CODE3",
             "kakaoImagePath": "FAKE_IMG3",
             "kakaoEmail": "FAKE_EMAIL3"
         }
